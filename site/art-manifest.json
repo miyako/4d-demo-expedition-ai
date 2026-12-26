@@ -1,0 +1,61 @@
+{
+  "generator": {
+    "service": "OpenRouter (image generation through the OpenRouter MCP server)",
+    "model": "recraft/recraft-v4.1",
+    "cost_per_image_usd": 0.035,
+    "generated": "2026-12-27"
+  },
+  "notes": [
+    "Images are stored in site/public/art as JPEG. Generated as WebP at 1800 or 1200 px wide, then converted with sips (quality 84).",
+    "The trip-planner image needed a second request: the first timed out and was not returned. Whether the timed-out request was billed is not known.",
+    "No API key or signed URL is stored in this file or elsewhere in the repository."
+  ],
+  "images": [
+    {
+      "file": "art/hero.jpg",
+      "used_in": ["site/src/pages/index.astro", "site/src/pages/brochure.astro"],
+      "aspect_ratio": "16:9",
+      "resolution": "2K",
+      "prompt": "Wide 16:9 scene: a high alpine basecamp at first light. Three orange-and-sage tents on a grey moraine, a braided glacier river and a snowy ridge far below, a dashed tangerine route line climbing across the valley toward a distant pass, and a small brass compass resting on a folded topographic map in the lower left foreground. Keep the left third calm and uncluttered for headline text. Editorial flat illustration with soft gouache texture and subtle paper grain; limited palette of deep spruce green, glacier blue, warm cream paper, sand and a single tangerine-orange accent; clean shapes, generous negative space; no text, no lettering, no numbers, no logos, no watermark."
+    },
+    {
+      "file": "art/cover.jpg",
+      "used_in": ["site/src/pages/brochure.astro"],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "prompt": "Vertical 3:4 composition: a single lit expedition tent under a huge night sky over a dark mountain ridge, a faint milky way, a thin tangerine headlamp glow on the snow in the foreground, a small compass-rose shape traced in the sky. Calm blue-black and spruce palette with glacier-blue highlights and one tangerine-orange accent. Editorial flat illustration with soft gouache texture and subtle paper grain; clean shapes, generous negative space at the top for a title; no text, no lettering, no numbers, no logos, no watermark."
+    },
+    {
+      "file": "art/itinerary-map.jpg",
+      "used_in": ["site/src/pages/index.astro", "site/src/pages/brochure.astro"],
+      "aspect_ratio": "4:3",
+      "prompt": "Top-down view of a folded cartographic map of a mountain valley: fine contour lines in ink, a river and two lakes in glacier blue, forest patches in spruce green, a dashed tangerine route linking five plain circular waypoint markers, a few small cairn stones along the trail and a compass rose in one corner. Precise flat cartography style on warm cream paper; no text, no lettering, no numbers, no logos, no watermark."
+    },
+    {
+      "file": "art/trip-planner.jpg",
+      "used_in": ["site/src/pages/index.astro", "site/src/pages/brochure.astro"],
+      "aspect_ratio": "4:3",
+      "attempts": 2,
+      "prompt": "Overhead view of a field notebook open on a cream linen tabletop beside a pencil, a folded paper itinerary with day columns and ticked checkboxes drawn as abstract lines, a steel thermos cup and a brass compass. The notebook pages show only faint ruled lines and simple sketched route symbols, no handwriting. Editorial flat illustration with soft gouache texture and subtle paper grain; palette of spruce green, glacier blue, warm cream and sand with one tangerine-orange accent; no text, no lettering, no numbers, no logos, no watermark."
+    },
+    {
+      "file": "art/availability.jpg",
+      "used_in": ["site/src/pages/index.astro", "site/src/pages/brochure.astro"],
+      "aspect_ratio": "4:3",
+      "prompt": "A neat grid of square tiles like an expedition equipment board, each tile holding a small flat icon object: a tent, a kayak paddle, a coil of rope, an ice axe, a rucksack, a lantern, a pair of boots, a first-aid kit. Some tiles glow tangerine as reserved, others are pale sage as free, and one tile is slightly lifted to show a fresh booking. Editorial flat illustration with soft gouache texture and subtle paper grain; palette of spruce green, glacier blue, warm cream and sand with a tangerine-orange accent; no text, no lettering, no numbers, no logos, no watermark."
+    },
+    {
+      "file": "art/risk-briefing.jpg",
+      "used_in": ["site/src/pages/index.astro", "site/src/pages/brochure.astro"],
+      "aspect_ratio": "4:3",
+      "prompt": "A high mountain pass under a building weather front: a dark slate cloud bank rolling in from the right with a band of glacier-blue light on the left, a weather station mast on a rock, and in the foreground a clipboard briefing card with a horizontal tangerine-orange warning band and blank checklist lines. Editorial flat illustration with soft gouache texture and subtle paper grain; palette of slate, glacier blue, spruce, cream and one tangerine-orange accent; no text, no lettering, no numbers, no logos, no watermark."
+    },
+    {
+      "file": "art/travel-dossier.jpg",
+      "used_in": ["site/src/pages/index.astro", "site/src/pages/brochure.astro"],
+      "aspect_ratio": "4:3",
+      "prompt": "A leather travel folio open on a desk: a printed itinerary sheet, a passport with a stamped page, paper tickets, a permit card with a round stamp, a wax-sealed envelope in tangerine, a pressed wildflower and a brass compass. Flat editorial still-life illustration with soft gouache texture and subtle paper grain; palette of warm tan leather, cream paper, spruce green, glacier blue and one tangerine-orange accent; no readable text, no lettering, no numbers, no logos, no watermark."
+    }
+  ],
+  "fallback": "No image failed permanently. Where a picture is not generated, the site and brochure use the hand-drawn SVG diagram in site/src/components/Diagram.astro."
+}

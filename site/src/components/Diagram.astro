@@ -1,0 +1,73 @@
+<!-- Hand-drawn SVG: how the pieces of one itinerary connect. Labels are plain text so the diagram stays readable at any width. -->
+<svg class="diagram" viewBox="0 0 960 520" role="img" aria-labelledby="diagram-title diagram-desc" xmlns="http://www.w3.org/2000/svg">
+	<title id="diagram-title">How the pieces of an itinerary connect</title>
+	<desc id="diagram-desc">Participants, guides and suppliers feed one itinerary. The itinerary feeds availability, the risk briefing and the traveller dossier. Three external data sources feed the map, the briefing and the availability engine.</desc>
+	<defs>
+		<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+			<path d="M0 0 10 5 0 10z" fill="#5B6661" />
+		</marker>
+	</defs>
+
+	<!-- inbound lines -->
+	<g fill="none" stroke="#5B6661" stroke-width="2" marker-end="url(#arrow)">
+		<path d="M260 95 L372 205" />
+		<path d="M260 240 L372 232" />
+		<path d="M260 385 L372 258" />
+		<path d="M588 215 L698 95" />
+		<path d="M588 232 L698 240" />
+		<path d="M588 258 L698 385" />
+	</g>
+
+	<!-- left column: who and what -->
+	<g font-family="inherit">
+		<rect x="40" y="60" width="220" height="70" rx="12" fill="#FBF8F1" stroke="#D9D0BE" stroke-width="2" />
+		<text x="150" y="91" text-anchor="middle" font-size="18" font-weight="700" fill="#1B2A2E">Participants</text>
+		<text x="150" y="114" text-anchor="middle" font-size="14" fill="#5B6661">fitness, diet, passports</text>
+
+		<rect x="40" y="205" width="220" height="70" rx="12" fill="#FBF8F1" stroke="#D9D0BE" stroke-width="2" />
+		<text x="150" y="236" text-anchor="middle" font-size="18" font-weight="700" fill="#1B2A2E">Guides and crew</text>
+		<text x="150" y="259" text-anchor="middle" font-size="14" fill="#5B6661">certificates, days off</text>
+
+		<rect x="40" y="350" width="220" height="70" rx="12" fill="#FBF8F1" stroke="#D9D0BE" stroke-width="2" />
+		<text x="150" y="381" text-anchor="middle" font-size="18" font-weight="700" fill="#1B2A2E">Suppliers and kit</text>
+		<text x="150" y="404" text-anchor="middle" font-size="14" fill="#5B6661">commitments, stock, permits</text>
+	</g>
+
+	<!-- centre: the itinerary -->
+	<g>
+		<rect x="372" y="180" width="216" height="104" rx="16" fill="#1F3B33" />
+		<text x="480" y="222" text-anchor="middle" font-size="22" font-weight="700" fill="#F3EDE0">Itinerary</text>
+		<text x="480" y="249" text-anchor="middle" font-size="14" fill="#D8C3A0">days, legs, camps</text>
+		<text x="480" y="268" text-anchor="middle" font-size="14" fill="#D8C3A0">and their order</text>
+	</g>
+
+	<!-- right column: what the itinerary drives -->
+	<g>
+		<rect x="700" y="60" width="220" height="70" rx="12" fill="#FBF8F1" stroke="#D9D0BE" stroke-width="2" />
+		<text x="810" y="91" text-anchor="middle" font-size="18" font-weight="700" fill="#1B2A2E">Availability</text>
+		<text x="810" y="114" text-anchor="middle" font-size="14" fill="#5B6661">resources, day by day</text>
+
+		<rect x="700" y="205" width="220" height="70" rx="12" fill="#FBF8F1" stroke="#D9D0BE" stroke-width="2" />
+		<text x="810" y="236" text-anchor="middle" font-size="18" font-weight="700" fill="#1B2A2E">Risk briefing</text>
+		<text x="810" y="259" text-anchor="middle" font-size="14" fill="#5B6661">per leg, dated and kept</text>
+
+		<rect x="700" y="350" width="220" height="70" rx="12" fill="#FBF8F1" stroke="#D9D0BE" stroke-width="2" />
+		<text x="810" y="381" text-anchor="middle" font-size="18" font-weight="700" fill="#1B2A2E">Traveller dossier</text>
+		<text x="810" y="404" text-anchor="middle" font-size="14" fill="#5B6661">PDF from issued records</text>
+	</g>
+
+	<!-- bottom band: external data, dashed because it can be unavailable -->
+	<g font-family="inherit">
+		<text x="40" y="462" font-size="13" font-weight="700" letter-spacing="1.2" fill="#5B6661">EXTERNAL DATA</text>
+		<rect x="40" y="474" width="280" height="36" rx="18" fill="none" stroke="#3C7C8C" stroke-width="2" stroke-dasharray="6 5" />
+		<text x="180" y="497" text-anchor="middle" font-size="14" fill="#1B2A2E">Open-Meteo: forecast, to briefing</text>
+		<rect x="340" y="474" width="280" height="36" rx="18" fill="none" stroke="#3C7C8C" stroke-width="2" stroke-dasharray="6 5" />
+		<text x="480" y="497" text-anchor="middle" font-size="14" fill="#1B2A2E">OpenStreetMap: places, to map</text>
+		<rect x="640" y="474" width="280" height="36" rx="18" fill="none" stroke="#3C7C8C" stroke-width="2" stroke-dasharray="6 5" />
+		<text x="780" y="497" text-anchor="middle" font-size="14" fill="#1B2A2E">Holiday calendars: to availability</text>
+	</g>
+</svg>
+
+<style>
+	.diagram { width: 100%; height: auto; }
+</style>

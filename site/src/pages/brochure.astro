@@ -1,0 +1,108 @@
+---
+import Base from '../layouts/Base.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Expedition brochure" description="Brochure of the Expedition demonstration application.">
+	<article class="page cover">
+		<img class="bg" src={`${b}/art/cover.jpg`} width="1200" height="1629" alt="A lit tent under a night sky over a snowfield, with the Milky Way above a dark ridge" />
+		<div class="cover-text">
+			<p class="eyebrow">Adventure travel operations</p>
+			<h1>Expedition</h1>
+			<p class="lede">Every route, guide and permit, planned before it is promised. Itineraries, guides, transport, equipment, permits, suppliers, weather and payments, checked against each other from the first enquiry to the final invoice.</p>
+			<p class="small-cover">A native desktop application demonstration, built with 4D.</p>
+		</div>
+	</article>
+
+	<article class="page">
+		<h2>A route, not a list</h2>
+		<p class="intro">A trip is a chain of days, legs and camps. Each one needs people, transport, kit and permission, so one late flight or one closed pass changes several things at once. Expedition keeps those links in one record and checks every change against the others before it is saved.</p>
+		<img class="strip" src={`${b}/art/hero.jpg`} width="1800" height="1029" alt="High alpine basecamp at first light, with tents, a glacier valley and a dashed route line" />
+		<div class="grid2">
+			<div>
+				<img class="fig" src={`${b}/art/itinerary-map.jpg`} width="1200" height="885" alt="Topographic map with a dashed route through five waypoints" />
+				<h3>Itinerary map</h3>
+				<p>Every leg, camp and crossing is drawn from the itinerary itself. Places come from OpenStreetMap's Nominatim, each with its source and the time it was retrieved.</p>
+			</div>
+			<div>
+				<img class="fig" src={`${b}/art/trip-planner.jpg`} width="1200" height="885" alt="Open field notebook beside a compass and a folded itinerary" />
+				<h3>Interactive trip planner</h3>
+				<p>Participants bring fitness levels, diets and passports. Guides bring certificates and days off. Each day is checked against them, and a refusal says why.</p>
+			</div>
+		</div>
+	</article>
+
+	<article class="page">
+		<h2>Commit only what is free</h2>
+		<img class="wide" src={`${b}/art/availability.jpg`} width="1200" height="885" alt="Grid of equipment tiles, some reserved in orange and some free in sage" />
+		<div class="grid2">
+			<div>
+				<h3>Availability engine</h3>
+				<p>Guides, vehicles, beds, boats and kit are counted day by day against bookings and public holidays.</p>
+			</div>
+			<div>
+				<h3>A booking that holds</h3>
+				<p>A booking reserves everything it needs in one transaction, or nothing. Double bookings and over-allocation are refused, and the message says why.</p>
+			</div>
+		</div>
+		<h2 class="second">Brief the team before the weather does</h2>
+		<img class="mid low" src={`${b}/art/risk-briefing.jpg`} width="1200" height="885" alt="Mountain pass under a storm front, with a clipboard briefing card in the foreground" />
+		<div class="grid2">
+			<div>
+				<h3>Operational risk briefing</h3>
+				<p>Each leg gets a dated briefing: forecast from Open-Meteo, exposure of the terrain, permits and the people involved. Open decisions come first.</p>
+			</div>
+			<div>
+				<h3>Readable when offline</h3>
+				<p>The last briefing and the data behind it keep their retrieval times, so the team can keep working when the network cannot.</p>
+			</div>
+		</div>
+	</article>
+
+	<article class="page">
+		<h2>A dossier for every traveller</h2>
+		<img class="tall" src={`${b}/art/travel-dossier.jpg`} width="1200" height="885" alt="Leather travel folio with itinerary, passport, permit and a sealed envelope" />
+		<p class="intro">A personalised PDF with the itinerary, the packing list the weather suggests, permits, emergency contacts and payments. It is written from the records as they stand when issued, so a reprint matches the original.</p>
+
+		<h2 class="second">Built on public data</h2>
+		<dl class="sources">
+			<dt>Open-Meteo</dt><dd>Forecast and climate for each leg. Free for non-commercial use; no key needed for this demonstration. Weather data CC BY 4.0.</dd>
+			<dt>OpenStreetMap</dt><dd>Map data behind the itinerary. Open Database Licence, © OpenStreetMap contributors.</dd>
+			<dt>Nominatim</dt><dd>Place names and coordinates, at most one request a second, as its usage policy asks.</dd>
+			<dt>Public holiday calendars</dt><dd>Closed days the availability engine respects. Source to be chosen; results cached and dated.</dd>
+		</dl>
+
+		<div class="status">
+			<p>This is a demonstration in preparation. The application is not built yet, so this brochure shows the planned scope and no screenshots or test results.</p>
+			<p><a href="https://github.com/miyako/4d-demo-expedition-ai">github.com/miyako/4d-demo-expedition-ai</a></p>
+		</div>
+		<small>Kestrel Ridge Expeditions is fictional, and so are its guides, travellers, suppliers and routes. Weather data by Open-Meteo.com (CC BY 4.0). Map data © OpenStreetMap contributors (ODbL). Illustrations generated with AI (Recraft V4.1 through OpenRouter).</small>
+	</article>
+</Base>
+<style>
+	@page { size: A4; margin: 0; }
+	:global(body) { background: #cfc8bb; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+	.page { width: 210mm; height: 297mm; margin: 0 auto 8mm; padding: 15mm 16mm; background: var(--paper); overflow: hidden; position: relative; break-after: page; font-size: 10.5pt; line-height: 1.5; display: flex; flex-direction: column; gap: 5mm; }
+	.page:last-child { break-after: auto; }
+	@media print { :global(body) { background: none; } .page { margin: 0; } }
+	h2 { font-size: 24pt; } h2.second { margin-top: 2mm; }
+	h3 { font-size: 12.5pt; margin-bottom: 1.5mm; }
+	p { margin: 0; color: #2e3a3d; } .intro { font-size: 12pt; max-width: 165mm; }
+	img { border: 1px solid var(--line); border-radius: 2mm; }
+	.wide, .mid, .tall, .strip { width: 100%; object-fit: cover; }
+	.wide { height: 96mm; } .mid { height: 72mm; } .tall { height: 98mm; } .strip { height: 100mm; object-position: 78% 58%; } .low { object-position: 50% 100%; }
+	.fig { width: 100%; height: 78mm; object-fit: cover; margin-bottom: 3mm; }
+	.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+	.cover { padding: 0; color: #fff; background: var(--spruce); }
+	.cover .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; }
+	.cover::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgb(12 24 32 / .72) 0%, rgb(12 24 32 / .3) 42%, rgb(12 24 32 / 0) 62%); }
+	.cover-text { position: relative; z-index: 2; padding: 22mm 20mm; max-width: 170mm; }
+	.eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 9pt; color: var(--sand); margin: 0 0 3mm; }
+	.cover h1 { font-size: 60pt; line-height: 1; margin: 0 0 6mm; }
+	.cover .lede { font-size: 15pt; line-height: 1.42; color: #F3EDE0; max-width: 140mm; }
+	.small-cover { margin-top: 6mm; font-size: 10pt; color: var(--sand); }
+	.status { margin-top: auto; display: grid; gap: 2mm; border-top: 1px solid var(--line); padding-top: 4mm; }
+	.status a { color: var(--tangerine); font-weight: 600; }
+	.sources { margin: 0; display: grid; grid-template-columns: 42mm 1fr; column-gap: 4mm; row-gap: 2.2mm; }
+	.sources dt { font-weight: 700; color: var(--ink); } .sources dd { margin: 0; color: #2e3a3d; font-size: 9.8pt; }
+	small { display: block; font-size: 7.8pt; line-height: 1.45; color: var(--soft); margin-top: auto; }
+</style>

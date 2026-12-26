@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Diagram from '../components/Diagram.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
+const repo = 'https://github.com/miyako/4d-demo-expedition-ai';
+const features = [
+	['Itinerary map', 'itinerary-map.jpg', 'Every leg, camp and crossing is drawn from the itinerary itself. Change one day and the rest of the route moves with it.'],
+	['Trip planner', 'trip-planner.jpg', 'Participants bring fitness levels, diets and passports. Guides bring certificates and days off. Each day is checked against them, and a refusal says why.'],
+	['Availability engine', 'availability.jpg', 'Guides, vehicles, beds, boats and kit are counted day by day against bookings and public holidays. A booking reserves everything it needs in one transaction, or nothing.'],
+	['Risk briefing', 'risk-briefing.jpg', 'Each leg gets a dated briefing: forecast, exposure, permits and the people involved. Open decisions come first, and the last briefing stays readable offline.'],
+	['Traveller dossier', 'travel-dossier.jpg', 'A personalised PDF with the itinerary, the packing list the weather suggests, permits, emergency contacts and payments. It is written from the records as they stand when issued.'],
+];
+const sources = [
+	['Open-Meteo', 'Forecast and climate for each leg', 'Free for non-commercial use. No key is needed for this demonstration. Weather data CC BY 4.0.'],
+	['OpenStreetMap', 'Map data behind the itinerary', 'Open Database Licence. © OpenStreetMap contributors.'],
+	['Nominatim', 'Place names and coordinates', 'Usage policy: at most one request a second, with an identifying user agent.'],
+	['Public holiday calendars', 'Closed days the availability engine respects', 'Source to be chosen. Results are cached and dated.'],
+];
+---
+<Base title="Expedition: adventure travel operations, planned to the day" description="A native desktop application demonstration for an adventure-travel operator: itineraries, availability, risk briefings and traveller dossiers." image={`${b}/art/hero.jpg`}>
+	<header class="hero">
+		<img class="hero-art" src={`${b}/art/hero.jpg`} width="1800" height="1029" alt="High alpine basecamp at first light, with three tents, a glacier valley and a dashed route line climbing toward a pass" fetchpriority="high" />
+		<nav><strong>Expedition</strong><span><a href="#features">Features</a><a href="#diagram">Connections</a><a href="#data">Data</a><a href={`${b}/Expedition-brochure.pdf`}>Brochure</a><a href={repo}>GitHub</a></span></nav>
+		<div class="pitch">
+			<h1>Every route, guide and permit, planned before it is promised.</h1>
+			<p>Expedition runs an adventure-travel operator from the first enquiry to the final invoice: itineraries, guides, transport, equipment, permits, suppliers, weather and payments, each checked against the others.</p>
+			<p class="go"><a class="btn" href="#features">See the features</a><a href={`${b}/Expedition-brochure.pdf`}>Read the brochure (PDF)</a></p>
+		</div>
+	</header>
+
+	<main>
+		<section id="features" class="intro">
+			<div class="lead"><h2>One itinerary drives the whole operation</h2><p>A trip is a sequence of days, legs and camps, each needing people, transport, kit and permission. Expedition keeps those dependencies in one place, so a late flight or a closed pass shows its effect on every other day.</p></div>
+		</section>
+
+		{features.map(([title, file, text], i) => (
+			<section class={`feature ${i % 2 ? 'flip' : ''}`}>
+				<div class="copy"><h2>{title}</h2><p>{text}</p></div>
+				<img src={`${b}/art/${file}`} width="1200" height="885" alt={title + ' illustration'} loading="lazy" />
+			</section>
+		))}
+
+		<section id="diagram" class="panel">
+			<div class="lead"><h2>How the pieces connect</h2><p>Three external sources feed the application. None of them holds business data: the operator's own records do, and they stay usable when a service is slow or unavailable.</p></div>
+			<Diagram />
+		</section>
+
+		<section id="data" class="sources">
+			<div><h2>Built on public data</h2><p>Each source is used for one purpose, is cached where its terms ask, and keeps the time it was retrieved.</p></div>
+			<ul>{sources.map(([name, use, terms]) => <li><strong>{name}</strong><span class="use">{use}</span><span class="terms">{terms}</span></li>)}</ul>
+		</section>
+
+		<section class="status">
+			<div><h2>Where this stands</h2></div>
+			<div>
+				<p>This is a demonstration in preparation. The application is not built yet, so this page shows the planned scope and no screenshots or test results. Both will be added once the application runs, and not before.</p>
+				<p><a href={repo}>Repository, brief and instructions on GitHub</a></p>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>Kestrel Ridge Expeditions is fictional, and so are its guides, travellers, suppliers and routes.</p>
+		<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Illustrations generated with AI (Recraft V4.1 through OpenRouter); the diagram is drawn by hand.</p>
+	</footer>
+</Base>
+<style>
+	.hero { position: relative; min-height: min(56.25vw, 92vh); display: flex; flex-direction: column; overflow: hidden; background: #F3EDE0; }
+	.hero-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 60%; }
+	nav { position: relative; display: flex; justify-content: space-between; align-items: baseline; padding: 1.5rem clamp(1.2rem, 5vw, 5rem); }
+	nav strong { font-size: 1.35rem; } nav span { display: flex; gap: 1.6rem; flex-wrap: wrap; } nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .98rem; } nav a:hover { text-decoration: underline; }
+	.pitch { position: relative; margin: 0 0 auto clamp(1.2rem, 5vw, 5rem); padding: 2rem 2.4rem 2.2rem; max-width: min(42vw, 38rem); background: rgb(251 248 241 / .95); border-radius: 16px; box-shadow: 0 24px 48px -28px rgb(27 42 46 / .5); }
+	h1 { font-size: clamp(2.2rem, 3.5vw, 3.6rem); font-weight: 700; }
+	.pitch p { font-size: clamp(1.05rem, 1.3vw, 1.25rem); margin-top: 1.3rem; max-width: 33rem; }
+	.go { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; }
+	.go a:not(.btn) { color: var(--ink); font-weight: 600; font-size: 1.05rem; }
+	.btn { display: inline-block; background: var(--spruce); color: #fff; padding: .75rem 1.3rem; border-radius: 7px; font-weight: 600; text-decoration: none; font-size: 1.05rem; } .btn:hover { background: var(--tangerine); }
+	main { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+	section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+	h2 { font-size: clamp(1.75rem, 3.2vw, 2.6rem); font-weight: 700; }
+	h2 + p, p + p { margin-top: .9rem; } section p { max-width: 36rem; color: #3b4452; }
+	.lead { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; align-items: end; } .lead p { margin: 0; }
+	.intro { padding-bottom: 1rem; }
+	.feature { display: grid; grid-template-columns: 1fr 1.25fr; gap: 2rem 4rem; align-items: center; padding: clamp(2.5rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--line); }
+	.feature.flip { grid-template-columns: 1.25fr 1fr; } .feature.flip .copy { order: 2; }
+	.feature img { width: 100%; border-radius: 10px; border: 1px solid var(--line); box-shadow: 0 18px 40px -22px rgb(27 42 46 / .45); }
+	.panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(1.4rem, 4vw, 3.2rem); }
+	.panel .lead { margin-bottom: 2rem; }
+	.sources { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem 4rem; }
+	ul { list-style: none; margin: 0; padding: 0; }
+	.sources li { border-top: 1px solid var(--line); padding: .95rem 0; display: grid; grid-template-columns: 12rem 1fr; gap: .2rem 1rem; }
+	.sources strong { font-weight: 700; }
+	.sources .use { color: var(--ink); } .sources .terms { grid-column: 2; color: var(--soft); font-size: .95rem; }
+	.status { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem 4rem; border-top: 1px solid var(--line); }
+	.status a { color: var(--ink); font-weight: 600; }
+	footer { border-top: 1px solid var(--line); padding: 2rem max(20px, calc((100vw - 1200px) / 2)) 3rem; font-size: .9rem; color: var(--soft); } footer p + p { margin-top: .4rem; }
+	@media (max-width: 800px) {
+		.hero { min-height: 0; } .hero-art { position: static; height: 62vw; order: 3; object-position: 82% 50%; }
+		.pitch { max-width: none; margin: 0 1.2rem 1.5rem; padding: 1.4rem 1.4rem 1.6rem; } nav span a:nth-child(-n+3) { display: none; }
+		.lead, .feature, .feature.flip, .sources, .status { grid-template-columns: 1fr; } .feature.flip .copy { order: 0; }
+		.sources li { grid-template-columns: 1fr; }
+	}
+</style>

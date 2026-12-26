@@ -1,0 +1,30 @@
+---
+import '@fontsource-variable/figtree';
+const { title, description, image } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	{image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231F3B33'/><path d='M16 5 25 25H7Z' fill='none' stroke='%23D9642B' stroke-width='3.2' stroke-linejoin='round'/><circle cx='16' cy='19' r='2.4' fill='%23D9642B'/></svg>" />
+</head>
+<body><slot /></body>
+</html>
+<style is:global>
+	:root { --paper:#F3EDE0; --card:#FBF8F1; --ink:#1B2A2E; --soft:#5B6661; --spruce:#1F3B33; --glacier:#3C7C8C; --tangerine:#D9642B; --sand:#D8C3A0; --line:#D9D0BE; color-scheme: light; }
+	* { box-sizing: border-box; }
+	html { scroll-behavior: smooth; }
+	body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 'Avenir Next', 'Figtree Variable', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+	h1, h2, h3 { line-height: 1.12; letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+	p { margin: 0; text-wrap: pretty; }
+	img { max-width: 100%; height: auto; display: block; }
+	a { color: var(--tangerine); text-underline-offset: .2em; }
+	a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--glacier); outline-offset: 3px; }
+	@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
