@@ -50,3 +50,8 @@ Re-records the answers of the three public services into `Resources/fixtures`. T
 ## Limitations in brief
 
 The application is single-user, has no sign-in, and has been run on macOS only. A dark window is generated from the same layout and chosen by the appearance preference, but its colours have been checked only in part, and the accent colour is stored, not applied. Several operations are available through services and tests but not yet through screens. The screens have been checked visually once, not clicked through by an automated run. The full list is in [docs/limitations.md](docs/limitations.md).
+
+## Build record
+
+- **Work time:** the session ran from 08:19 to 11:07 JST on 27 December 2026, about 2 hours 48 minutes. The 4D application was requested at 09:48, so its work took about 1 hour 19 minutes of that.
+- **Tokens:** the conversation's context held 724,646 tokens at 11:07, 72 % of its window. The tools used for this session do not report the total tokens spent over the whole session.
