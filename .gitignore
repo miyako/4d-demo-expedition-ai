@@ -3,3 +3,12 @@ node_modules/
 dist/
 .astro/
 .env
+
+# 4D project: data, logs, derived files and user preferences
+Project/DerivedData/
+Project/Logs/
+Project/Data/
+Data/
+Logs/
+userPreferences.*/
+validation-out/

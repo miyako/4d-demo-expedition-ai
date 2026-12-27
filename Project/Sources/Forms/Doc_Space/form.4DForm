@@ -1,0 +1,23 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailPrinter",
+	"width": 523,
+	"height": 10,
+	"markerHeader": 0,
+	"markerBody": 10,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {}
+		}
+	]
+}

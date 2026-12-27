@@ -1,0 +1,2 @@
+PASS reopen / the data file reopens with the figures the first run left
+PASS reopen / reopening does not create demonstration data again

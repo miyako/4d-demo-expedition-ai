@@ -1,0 +1,178 @@
+PASS start / a fresh data file receives the demonstration data
+PASS calendar / ISO date round trip
+PASS calendar / a Sunday is a weekend day
+PASS calendar / a Friday is a working day
+PASS calendar / public holidays and weekends are skipped
+PASS calendar / five working days from a Monday skip the weekend
+PASS calendar / a country without a calendar is reported
+PASS formatting / money has two decimals and a thousands separator
+PASS formatting / a day reads as 19 Jun 2027
+PASS formatting / a percentage has one decimal
+PASS external / the address answer is parsed
+PASS external / Lofoten is found where it is
+PASS external / the address query is encoded
+PASS external / the climate of twelve months is computed
+PASS external / each month averages five years
+PASS external / January in the Dolomites is cold
+PASS external / the coldest January day is below freezing
+PASS external / a climate day with an invalid date is refused
+PASS external / climate arrays of different lengths are refused
+PASS external / a climate answer without its daily values is refused
+PASS external / the Italian holidays of 2027 are read
+PASS external / a holiday without a valid date is refused
+PASS external / an unreachable service gives a message, not a result
+PASS external / the failed request is logged as provenance
+PASS seed / the demonstration counts are complete
+PASS seed / public holidays are stored
+PASS seed / each trip is in its story status
+PASS seed / no booking is paid beyond its price
+PASS seed / no equipment is in negative stock
+PASS seed / every departed or confirmed trip has its permits and enough guides
+PASS seed / no accommodation holds more beds than it has
+PASS seed / no vehicle carries more people than it has seats
+PASS seed / everything taken out for the Torres trip is back
+PASS seed / the Lofoten trip still has 23 items out
+PASS seed / the cancelled trip's travellers are refunded in full
+PASS seed / the working date is 15 December 2026
+PASS seed / seeding a data file that holds data changes nothing
+PASS capacity / beds already booked are not free
+PASS capacity / beds are free on nights no one has booked
+PASS capacity / guides can lead twelve travellers
+PASS capacity / the bus has ten seats left on its departure day
+PASS capacity / nights that only touch do not overlap
+PASS capacity / days that touch share the day
+PASS capacity / beds beyond what the hut has are refused
+PASS capacity / a vehicle of another destination is refused
+PASS capacity / seats beyond the vehicle are refused
+PASS capacity / a hut of another destination is refused
+PASS capacity / a reservation within the beds is accepted
+PASS permits / a permit that takes longer than the trip allows is refused
+PASS permits / applied in time is accepted
+PASS permits / granted for a year
+PASS permits / the trip still waits for its other permit
+PASS permits / the Nepal permit is applied for
+PASS permits / a permit that would expire before the trip ends is refused
+PASS permits / a second permit is applied for
+PASS permits / a refusal needs a reason
+PASS permits / a refusal is recorded
+PASS permits / a permit that is not applied for cannot be granted
+PASS guides / a first-aid certificate that ends before the trip is refused
+PASS guides / an inactive guide is refused
+PASS guides / the role must be lead or assistant
+PASS guides / a lead is allocated
+PASS guides / a guide cannot be allocated twice to one trip
+PASS guides / a guide cannot be in two places at once
+PASS guides / a guide can be released before the trip runs
+PASS guides / the trip has no lead after the release
+PASS bookings / a draft trip takes no bookings
+PASS bookings / sales open
+PASS bookings / a trip with no guide can lead nobody
+PASS bookings / a lead guide is allocated
+PASS bookings / the first traveller is booked
+PASS bookings / a traveller cannot book the same trip twice
+PASS bookings / a full trip is refused
+PASS bookings / a second trip opens with room
+PASS bookings / a passport that expires too soon is refused
+PASS bookings / the refused booking leaves no record
+PASS bookings / the booking is priced when it is made
+PASS payments / sales open
+PASS payments / a lead guide is allocated
+PASS payments / a payment must be above zero
+PASS payments / a payment needs a reference
+PASS payments / a payment is recorded
+PASS payments / the same reference is recorded only once
+PASS payments / a payment cannot exceed the price
+PASS payments / the balance follows the payments
+PASS payments / 92 days notice refunds in full
+PASS payments / 52 days notice refunds half
+PASS payments / 27 days notice refunds nothing
+PASS payments / a refund never exceeds what was paid
+PASS trips / a trip must start after today
+PASS trips / the minimum cannot exceed the maximum
+PASS trips / a trip without an itinerary is not opened
+PASS trips / the first leg starts on the first day
+PASS trips / the itinerary is added
+PASS trips / sales are opened
+PASS trips / an open trip without its permit cannot be confirmed
+PASS trips / the itinerary created the trip's permit requirements
+PASS trips / only a confirmed trip can start
+PASS trips / a trip cannot be cancelled without a reason
+PASS trips / only a running trip can be completed
+PASS trips / a confirmed trip cannot start before its first day
+PASS trips / departures show the trips with room for the group
+PASS trips / departures leave out trips without room for the group
+PASS trips / a draft trip can be cancelled with a reason
+PASS equipment / the kayak stock is the receipts less the issues
+PASS equipment / no more kayaks than are in stock
+PASS equipment / nothing is taken out for a draft trip
+PASS equipment / no more than is out can be returned
+PASS equipment / a delivery must be above zero
+PASS equipment / the items out on the running trip are counted
+PASS equipment / the kayak stock is below its reorder level
+PASS equipment / a return within what is out is accepted
+PASS equipment / the returned bags are back in stock
+PASS risk / the score is between zero and one hundred
+PASS risk / the score is the sum of its factors
+PASS risk / the Dolomites briefing is already issued for these facts
+PASS risk / the first version is issued
+PASS risk / assessing the same facts again gives the same fingerprint
+PASS risk / issuing again with the same facts changes nothing
+PASS risk / a lead guide changes the facts
+PASS risk / new facts issue version two
+PASS risk / version one is superseded
+PASS risk / version one keeps the facts it was issued with
+PASS risk / a lead guide lowers the score
+PASS search / text finds a trip and its destination
+PASS search / a status filter keeps only that status
+PASS search / a date range keeps trips starting inside it and includes the Dolomites
+PASS search / an amount range keeps bookings priced inside it
+PASS search / results export to CSV
+PASS search / the CSV has a header and one line per row
+PASS documents / the travel dossier is written as a PDF
+PASS documents / the dossier runs to several pages
+PASS documents / unchanged content is not issued again
+PASS documents / a cancelled place has no dossier
+PASS documents / the booking statement is written
+PASS documents / the statement shows the balance still owed
+PASS documents / the balance is paid
+PASS documents / a changed statement issues version two
+PASS documents / version one is superseded and keeps its content
+PASS documents / the risk briefing is written
+PASS documents / a table runs over several pages
+PASS documents / every page starts with the table heading
+PASS documents / no row is lost between pages
+PASS tour / the tour has eight steps
+PASS tour / step 1 behaves as the tour says: done
+PASS tour / step 2 behaves as the tour says: done
+PASS tour / step 3 behaves as the tour says: done
+PASS tour / step 4 behaves as the tour says: refused
+PASS tour / step 5 behaves as the tour says: refused
+PASS tour / step 6 behaves as the tour says: done
+PASS tour / step 7 behaves as the tour says: refused
+PASS tour / step 8 behaves as the tour says: done
+PASS tour / a refused step changes nothing: no booking was made for TRV-026
+PASS tour / a refused payment leaves the balance unchanged
+PASS preferences / the defaults are the system appearance and the dashboard
+PASS preferences / a valid preference is saved
+PASS preferences / a saved preference is read back
+PASS preferences / an unknown appearance is refused
+PASS preferences / an unknown preference is refused
+PASS preferences / a refused value leaves the saved one
+PASS preferences / a damaged file falls back to the defaults
+PASS preferences / dark appearance opens the dark window
+PASS preferences / light appearance opens the light window
+PASS analysis / destinations are listed
+PASS analysis / the destinations add up to the confirmed places
+PASS analysis / the months add up to the same places
+PASS analysis / revenue is the price of the confirmed places
+PASS analysis / months are in date order
+PASS analysis / the bar shows one block per two travellers
+PASS live / the address service answers with places
+PASS live / the climate service answers with twelve months
+PASS live / the holiday service answers with the holidays of the year
+PASS live / every request is logged with its outcome
+PASS rollback / a failure half-way is reported
+PASS rollback / and leaves no record behind
+PASS reset / reset restores the demonstration data
+PASS reset / two resets give identical figures
+TOTAL 177 failed 0

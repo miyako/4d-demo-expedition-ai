@@ -1,0 +1,2082 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"width": 1120,
+	"height": 740,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"destination": "detailScreen",
+	"windowTitle": "Expedition",
+	"method": "method.4dm",
+	"events": [
+		"onLoad",
+		"onUnload",
+		"onClick",
+		"onDoubleClick",
+		"onSelectionChange"
+	],
+	"menuBar": "Menu Bar #1",
+	"pages": [
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 1120,
+					"height": 740,
+					"fill": "#151A19",
+					"stroke": "transparent",
+					"borderRadius": 6
+				},
+				"side": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 220,
+					"height": 740,
+					"fill": "#0D1110",
+					"stroke": "transparent",
+					"borderRadius": 6
+				},
+				"brand": {
+					"type": "text",
+					"left": 22,
+					"top": 26,
+					"width": 190,
+					"height": 28,
+					"text": "Expedition",
+					"fontFamily": "Avenir Next",
+					"fontSize": 19,
+					"stroke": "#FFFFFF",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"brandsub": {
+					"type": "text",
+					"left": 22,
+					"top": 54,
+					"width": 190,
+					"height": 18,
+					"text": "Operations desk",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#A9C7C7",
+					"textAlign": "left"
+				},
+				"nav_dash": {
+					"type": "button",
+					"left": 16,
+					"top": 100,
+					"width": 188,
+					"height": 28,
+					"text": "Dashboard",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"nav_trips": {
+					"type": "button",
+					"left": 16,
+					"top": 136,
+					"width": 188,
+					"height": 28,
+					"text": "Trips",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"nav_search": {
+					"type": "button",
+					"left": 16,
+					"top": 172,
+					"width": 188,
+					"height": 28,
+					"text": "Search",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"nav_stock": {
+					"type": "button",
+					"left": 16,
+					"top": 208,
+					"width": 188,
+					"height": 28,
+					"text": "Equipment",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"nav_docs": {
+					"type": "button",
+					"left": 16,
+					"top": 244,
+					"width": 188,
+					"height": 28,
+					"text": "Documents",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"nav_tour": {
+					"type": "button",
+					"left": 16,
+					"top": 280,
+					"width": 188,
+					"height": 28,
+					"text": "Guided tour",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"nav_analysis": {
+					"type": "button",
+					"left": 16,
+					"top": 316,
+					"width": 188,
+					"height": 28,
+					"text": "Analysis",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"foot": {
+					"type": "text",
+					"left": 22,
+					"top": 690,
+					"width": 190,
+					"height": 34,
+					"text": "Fictional demonstration data. Demonstration as of 15 December 2026.",
+					"fontFamily": "Avenir Next",
+					"fontSize": 9,
+					"stroke": "#A9C7C7",
+					"textAlign": "left"
+				},
+				"message": {
+					"type": "input",
+					"left": 240,
+					"top": 706,
+					"width": 840,
+					"height": 20,
+					"dataSource": "Form.message",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#98A9A5",
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"p_dash_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Dashboard",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_dash_box0": {
+					"type": "rectangle",
+					"left": 240,
+					"top": 70,
+					"width": 196,
+					"height": 88,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_dash_lab0": {
+					"type": "input",
+					"left": 252,
+					"top": 80,
+					"width": 176,
+					"height": 16,
+					"dataSource": "Form.lab0",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"p_dash_kpi0": {
+					"type": "input",
+					"left": 252,
+					"top": 100,
+					"width": 176,
+					"height": 42,
+					"dataSource": "Form.kpi0",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 24,
+					"stroke": "#59C39B",
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"p_dash_box1": {
+					"type": "rectangle",
+					"left": 450,
+					"top": 70,
+					"width": 196,
+					"height": 88,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_dash_lab1": {
+					"type": "input",
+					"left": 462,
+					"top": 80,
+					"width": 176,
+					"height": 16,
+					"dataSource": "Form.lab1",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"p_dash_kpi1": {
+					"type": "input",
+					"left": 462,
+					"top": 100,
+					"width": 176,
+					"height": 42,
+					"dataSource": "Form.kpi1",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 24,
+					"stroke": "#59C39B",
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"p_dash_box2": {
+					"type": "rectangle",
+					"left": 660,
+					"top": 70,
+					"width": 196,
+					"height": 88,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_dash_lab2": {
+					"type": "input",
+					"left": 672,
+					"top": 80,
+					"width": 176,
+					"height": 16,
+					"dataSource": "Form.lab2",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"p_dash_kpi2": {
+					"type": "input",
+					"left": 672,
+					"top": 100,
+					"width": 176,
+					"height": 42,
+					"dataSource": "Form.kpi2",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 24,
+					"stroke": "#59C39B",
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"p_dash_box3": {
+					"type": "rectangle",
+					"left": 870,
+					"top": 70,
+					"width": 196,
+					"height": 88,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_dash_lab3": {
+					"type": "input",
+					"left": 882,
+					"top": 80,
+					"width": 176,
+					"height": 16,
+					"dataSource": "Form.lab3",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"p_dash_kpi3": {
+					"type": "input",
+					"left": 882,
+					"top": 100,
+					"width": 176,
+					"height": 42,
+					"dataSource": "Form.kpi3",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 24,
+					"stroke": "#59C39B",
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"p_dash_departures": {
+					"type": "listbox",
+					"left": 240,
+					"top": 176,
+					"width": 840,
+					"height": 250,
+					"listboxType": "collection",
+					"dataSource": "Form.p_dash_departuresRows",
+					"currentItemSource": "Form.p_dash_departuresItem",
+					"columns": [
+						{
+							"name": "p_dash_departures_c0",
+							"dataSource": "This.number",
+							"width": 96,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_departures_h0",
+								"text": "Trip",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_dash_departures_c1",
+							"dataSource": "This.name",
+							"width": 220,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_departures_h1",
+								"text": "Name",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_dash_departures_c2",
+							"dataSource": "This.dates",
+							"width": 170,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_departures_h2",
+								"text": "Dates",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_dash_departures_c3",
+							"dataSource": "This.status",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_departures_h3",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_dash_departures_c4",
+							"dataSource": "This.sold",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_departures_h4",
+								"text": "Sold",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_dash_departures_c5",
+							"dataSource": "This.left",
+							"width": 90,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_departures_h5",
+								"text": "Left",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_dash_alerts": {
+					"type": "listbox",
+					"left": 240,
+					"top": 446,
+					"width": 840,
+					"height": 240,
+					"listboxType": "collection",
+					"dataSource": "Form.p_dash_alertsRows",
+					"currentItemSource": "Form.p_dash_alertsItem",
+					"columns": [
+						{
+							"name": "p_dash_alerts_c0",
+							"dataSource": "This.kind",
+							"width": 150,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_alerts_h0",
+								"text": "Kind",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_dash_alerts_c1",
+							"dataSource": "This.detail",
+							"width": 650,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_dash_alerts_h1",
+								"text": "What needs attention",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_trips_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Trips",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_trips_list": {
+					"type": "listbox",
+					"left": 240,
+					"top": 64,
+					"width": 840,
+					"height": 200,
+					"listboxType": "collection",
+					"dataSource": "Form.p_trips_listRows",
+					"currentItemSource": "Form.p_trips_listItem",
+					"columns": [
+						{
+							"name": "p_trips_list_c0",
+							"dataSource": "This.number",
+							"width": 96,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_list_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_list_c1",
+							"dataSource": "This.name",
+							"width": 220,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_list_h1",
+								"text": "Name",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_list_c2",
+							"dataSource": "This.destination",
+							"width": 140,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_list_h2",
+								"text": "Destination",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_list_c3",
+							"dataSource": "This.dates",
+							"width": 180,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_list_h3",
+								"text": "Dates",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_list_c4",
+							"dataSource": "This.status",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_list_h4",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_list_c5",
+							"dataSource": "This.sold",
+							"width": 80,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_list_h5",
+								"text": "Sold",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_trips_open": {
+					"type": "button",
+					"left": 240,
+					"top": 272,
+					"width": 110,
+					"height": 28,
+					"text": "Open sales",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_confirm": {
+					"type": "button",
+					"left": 358,
+					"top": 272,
+					"width": 100,
+					"height": 28,
+					"text": "Confirm",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_start": {
+					"type": "button",
+					"left": 466,
+					"top": 272,
+					"width": 100,
+					"height": 28,
+					"text": "Start trip",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_complete": {
+					"type": "button",
+					"left": 574,
+					"top": 272,
+					"width": 100,
+					"height": 28,
+					"text": "Complete",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_cancel": {
+					"type": "button",
+					"left": 682,
+					"top": 272,
+					"width": 110,
+					"height": 28,
+					"text": "Cancel trip",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_book": {
+					"type": "button",
+					"left": 240,
+					"top": 306,
+					"width": 130,
+					"height": 28,
+					"text": "Book traveller",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_pay": {
+					"type": "button",
+					"left": 378,
+					"top": 306,
+					"width": 140,
+					"height": 28,
+					"text": "Record payment",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_risk": {
+					"type": "button",
+					"left": 526,
+					"top": 306,
+					"width": 170,
+					"height": 28,
+					"text": "Issue risk briefing",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_dossier": {
+					"type": "button",
+					"left": 704,
+					"top": 306,
+					"width": 90,
+					"height": 28,
+					"text": "Dossier",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_statement": {
+					"type": "button",
+					"left": 802,
+					"top": 306,
+					"width": 96,
+					"height": 28,
+					"text": "Statement",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_trips_detail_box": {
+					"type": "rectangle",
+					"left": 240,
+					"top": 344,
+					"width": 400,
+					"height": 376,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_trips_detail": {
+					"type": "input",
+					"left": 252,
+					"top": 354,
+					"width": 376,
+					"height": 356,
+					"dataSource": "Form.tripDetail",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"multiline": "yes",
+					"scrollbarVertical": "automatic"
+				},
+				"p_trips_bookings": {
+					"type": "listbox",
+					"left": 656,
+					"top": 344,
+					"width": 424,
+					"height": 376,
+					"listboxType": "collection",
+					"dataSource": "Form.p_trips_bookingsRows",
+					"currentItemSource": "Form.p_trips_bookingsItem",
+					"columns": [
+						{
+							"name": "p_trips_bookings_c0",
+							"dataSource": "This.number",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_bookings_h0",
+								"text": "Booking",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_bookings_c1",
+							"dataSource": "This.traveller",
+							"width": 140,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_bookings_h1",
+								"text": "Traveller",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_bookings_c2",
+							"dataSource": "This.status",
+							"width": 80,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_bookings_h2",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_trips_bookings_c3",
+							"dataSource": "This.balance",
+							"width": 80,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_trips_bookings_h3",
+								"text": "Balance",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_search_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Search",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_search_text_l": {
+					"type": "text",
+					"left": 240,
+					"top": 66,
+					"width": 200,
+					"height": 16,
+					"text": "Text",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_text": {
+					"type": "input",
+					"left": 240,
+					"top": 84,
+					"width": 192,
+					"height": 26,
+					"dataSource": "Form.q",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_type_l": {
+					"type": "text",
+					"left": 452,
+					"top": 66,
+					"width": 150,
+					"height": 16,
+					"text": "Type",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_type": {
+					"type": "input",
+					"left": 452,
+					"top": 84,
+					"width": 142,
+					"height": 26,
+					"dataSource": "Form.type",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_status_l": {
+					"type": "text",
+					"left": 614,
+					"top": 66,
+					"width": 110,
+					"height": 16,
+					"text": "Status",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_status": {
+					"type": "input",
+					"left": 614,
+					"top": 84,
+					"width": 102,
+					"height": 26,
+					"dataSource": "Form.status",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_from_l": {
+					"type": "text",
+					"left": 736,
+					"top": 66,
+					"width": 150,
+					"height": 16,
+					"text": "From (2027-01-31)",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_from": {
+					"type": "input",
+					"left": 736,
+					"top": 84,
+					"width": 142,
+					"height": 26,
+					"dataSource": "Form.from",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_to_l": {
+					"type": "text",
+					"left": 240,
+					"top": 110,
+					"width": 150,
+					"height": 16,
+					"text": "To (ISO date)",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_to": {
+					"type": "input",
+					"left": 240,
+					"top": 128,
+					"width": 192,
+					"height": 26,
+					"dataSource": "Form.to",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_min_l": {
+					"type": "text",
+					"left": 448,
+					"top": 110,
+					"width": 150,
+					"height": 16,
+					"text": "Amount from",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_min": {
+					"type": "input",
+					"left": 448,
+					"top": 128,
+					"width": 150,
+					"height": 26,
+					"dataSource": "Form.min",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_max_l": {
+					"type": "text",
+					"left": 614,
+					"top": 110,
+					"width": 150,
+					"height": 16,
+					"text": "Amount to",
+					"fontFamily": "Avenir Next",
+					"fontSize": 10,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_search_max": {
+					"type": "input",
+					"left": 614,
+					"top": 128,
+					"width": 150,
+					"height": 26,
+					"dataSource": "Form.max",
+					"dataSourceTypeHint": "text",
+					"enterable": true,
+					"borderStyle": "solid",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"multiline": "no"
+				},
+				"p_search_go": {
+					"type": "button",
+					"left": 780,
+					"top": 128,
+					"width": 100,
+					"height": 28,
+					"text": "Search",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_search_export": {
+					"type": "button",
+					"left": 888,
+					"top": 128,
+					"width": 120,
+					"height": 28,
+					"text": "Export CSV",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_search_results": {
+					"type": "listbox",
+					"left": 240,
+					"top": 170,
+					"width": 840,
+					"height": 516,
+					"listboxType": "collection",
+					"dataSource": "Form.p_search_resultsRows",
+					"currentItemSource": "Form.p_search_resultsItem",
+					"columns": [
+						{
+							"name": "p_search_results_c0",
+							"dataSource": "This.type",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_search_results_h0",
+								"text": "Type",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_search_results_c1",
+							"dataSource": "This.label",
+							"width": 240,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_search_results_h1",
+								"text": "Label",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_search_results_c2",
+							"dataSource": "This.detail",
+							"width": 290,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_search_results_h2",
+								"text": "Detail",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_search_results_c3",
+							"dataSource": "This.status",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_search_results_h3",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_search_results_c4",
+							"dataSource": "This.date",
+							"width": 96,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_search_results_h4",
+								"text": "Date",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_stock_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Equipment",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_stock_list": {
+					"type": "listbox",
+					"left": 240,
+					"top": 64,
+					"width": 840,
+					"height": 480,
+					"listboxType": "collection",
+					"dataSource": "Form.p_stock_listRows",
+					"currentItemSource": "Form.p_stock_listItem",
+					"columns": [
+						{
+							"name": "p_stock_list_c0",
+							"dataSource": "This.code",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_stock_list_h0",
+								"text": "Code",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_stock_list_c1",
+							"dataSource": "This.name",
+							"width": 300,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_stock_list_h1",
+								"text": "Name",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_stock_list_c2",
+							"dataSource": "This.category",
+							"width": 140,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_stock_list_h2",
+								"text": "Category",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_stock_list_c3",
+							"dataSource": "This.stock",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_stock_list_h3",
+								"text": "In stock",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_stock_list_c4",
+							"dataSource": "This.reorder",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_stock_list_h4",
+								"text": "Reorder at",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_stock_list_c5",
+							"dataSource": "This.status",
+							"width": 80,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_stock_list_h5",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_stock_receive": {
+					"type": "button",
+					"left": 240,
+					"top": 560,
+					"width": 150,
+					"height": 28,
+					"text": "Receive delivery",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_stock_issue": {
+					"type": "button",
+					"left": 402,
+					"top": 560,
+					"width": 150,
+					"height": 28,
+					"text": "Issue to trip",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_stock_return": {
+					"type": "button",
+					"left": 564,
+					"top": 560,
+					"width": 150,
+					"height": 28,
+					"text": "Return from trip",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_docs_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Documents",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_docs_list": {
+					"type": "listbox",
+					"left": 240,
+					"top": 64,
+					"width": 840,
+					"height": 480,
+					"listboxType": "collection",
+					"dataSource": "Form.p_docs_listRows",
+					"currentItemSource": "Form.p_docs_listItem",
+					"columns": [
+						{
+							"name": "p_docs_list_c0",
+							"dataSource": "This.number",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h0",
+								"text": "Number",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_docs_list_c1",
+							"dataSource": "This.kind",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h1",
+								"text": "Kind",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_docs_list_c2",
+							"dataSource": "This.title",
+							"width": 180,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h2",
+								"text": "Title",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_docs_list_c3",
+							"dataSource": "This.trip",
+							"width": 110,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h3",
+								"text": "Trip",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_docs_list_c4",
+							"dataSource": "This.version",
+							"width": 70,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h4",
+								"text": "Version",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_docs_list_c5",
+							"dataSource": "This.issued",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h5",
+								"text": "Issued",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_docs_list_c6",
+							"dataSource": "This.status",
+							"width": 100,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_docs_list_h6",
+								"text": "Status",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_docs_show": {
+					"type": "button",
+					"left": 240,
+					"top": 560,
+					"width": 170,
+					"height": 28,
+					"text": "Show PDF on disk",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_docs_reprint": {
+					"type": "button",
+					"left": 422,
+					"top": 560,
+					"width": 150,
+					"height": 28,
+					"text": "Reprint",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_analysis_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Analysis",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_analysis_dest_t": {
+					"type": "text",
+					"left": 240,
+					"top": 60,
+					"width": 840,
+					"height": 18,
+					"text": "By destination: sold places, fill of the departures, and revenue of confirmed places",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_analysis_dest": {
+					"type": "listbox",
+					"left": 240,
+					"top": 82,
+					"width": 840,
+					"height": 200,
+					"listboxType": "collection",
+					"dataSource": "Form.p_analysis_destRows",
+					"currentItemSource": "Form.p_analysis_destItem",
+					"columns": [
+						{
+							"name": "p_analysis_dest_c0",
+							"dataSource": "This.destination",
+							"width": 200,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_dest_h0",
+								"text": "Destination",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_dest_c1",
+							"dataSource": "This.departures",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_dest_h1",
+								"text": "Departures",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_dest_c2",
+							"dataSource": "This.travellers",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_dest_h2",
+								"text": "Travellers",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_dest_c3",
+							"dataSource": "This.fill",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_dest_h3",
+								"text": "Fill",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_dest_c4",
+							"dataSource": "This.revenue",
+							"width": 240,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_dest_h4",
+								"text": "Revenue",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_analysis_month_t": {
+					"type": "text",
+					"left": 240,
+					"top": 296,
+					"width": 840,
+					"height": 18,
+					"text": "By month of departure: travellers on the departures that start in the month (one block per two travellers)",
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#98A9A5",
+					"textAlign": "left"
+				},
+				"p_analysis_month": {
+					"type": "listbox",
+					"left": 240,
+					"top": 318,
+					"width": 840,
+					"height": 378,
+					"listboxType": "collection",
+					"dataSource": "Form.p_analysis_monthRows",
+					"currentItemSource": "Form.p_analysis_monthItem",
+					"columns": [
+						{
+							"name": "p_analysis_month_c0",
+							"dataSource": "This.month",
+							"width": 160,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_month_h0",
+								"text": "Month",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_month_c1",
+							"dataSource": "This.departures",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_month_h1",
+								"text": "Departures",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_month_c2",
+							"dataSource": "This.travellers",
+							"width": 120,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_month_h2",
+								"text": "Travellers",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						},
+						{
+							"name": "p_analysis_month_c3",
+							"dataSource": "This.bar",
+							"width": 420,
+							"minWidth": 24,
+							"truncateMode": "withEllipsis",
+							"enterable": false,
+							"verticalAlign": "middle",
+							"horizontalPadding": 5,
+							"header": {
+								"name": "p_analysis_month_h3",
+								"text": "Bar",
+								"horizontalPadding": 5,
+								"textAlign": "left"
+							}
+						}
+					],
+					"selectionMode": "single",
+					"rowHeight": "24px",
+					"headerHeight": "24px",
+					"resizingMode": "legacy",
+					"scrollbarHorizontal": "hidden",
+					"scrollbarVertical": "automatic",
+					"borderStyle": "none",
+					"fontFamily": "Avenir Next",
+					"fontSize": 12,
+					"horizontalLineStroke": "#34403E",
+					"verticalLineStroke": "transparent",
+					"fill": "#1E2524",
+					"stroke": "#E8EFED",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick",
+						"onClick"
+					]
+				},
+				"p_tour_title": {
+					"type": "text",
+					"left": 240,
+					"top": 22,
+					"width": 840,
+					"height": 34,
+					"text": "Guided tour",
+					"fontFamily": "Avenir Next",
+					"fontSize": 22,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"p_tour_pos": {
+					"type": "input",
+					"left": 240,
+					"top": 62,
+					"width": 840,
+					"height": 18,
+					"dataSource": "Form.tourPos",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 11,
+					"stroke": "#98A9A5",
+					"textAlign": "left",
+					"multiline": "no"
+				},
+				"p_tour_step": {
+					"type": "input",
+					"left": 240,
+					"top": 90,
+					"width": 840,
+					"height": 40,
+					"dataSource": "Form.tourTitle",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 20,
+					"stroke": "#59C39B",
+					"textAlign": "left",
+					"multiline": "no",
+					"fontWeight": "bold"
+				},
+				"p_tour_box": {
+					"type": "rectangle",
+					"left": 240,
+					"top": 140,
+					"width": 840,
+					"height": 180,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_tour_text": {
+					"type": "input",
+					"left": 256,
+					"top": 154,
+					"width": 808,
+					"height": 152,
+					"dataSource": "Form.tourText",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 14,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"multiline": "yes",
+					"scrollbarVertical": "automatic"
+				},
+				"p_tour_prev": {
+					"type": "button",
+					"left": 240,
+					"top": 334,
+					"width": 120,
+					"height": 28,
+					"text": "Previous",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_tour_do": {
+					"type": "button",
+					"left": 372,
+					"top": 334,
+					"width": 200,
+					"height": 28,
+					"text": "Do this step",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_tour_next": {
+					"type": "button",
+					"left": 584,
+					"top": 334,
+					"width": 120,
+					"height": 28,
+					"text": "Next",
+					"events": [
+						"onClick"
+					],
+					"fontFamily": "Avenir Next",
+					"fontSize": 12
+				},
+				"p_tour_result_box": {
+					"type": "rectangle",
+					"left": 240,
+					"top": 380,
+					"width": 840,
+					"height": 300,
+					"fill": "#1E2524",
+					"stroke": "#34403E",
+					"borderRadius": 6
+				},
+				"p_tour_result": {
+					"type": "input",
+					"left": 256,
+					"top": 394,
+					"width": 808,
+					"height": 272,
+					"dataSource": "Form.tourResult",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"hideFocusRing": true,
+					"fontFamily": "Avenir Next",
+					"fontSize": 13,
+					"stroke": "#E8EFED",
+					"textAlign": "left",
+					"multiline": "yes",
+					"scrollbarVertical": "automatic"
+				}
+			}
+		}
+	]
+}

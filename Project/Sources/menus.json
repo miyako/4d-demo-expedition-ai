@@ -1,0 +1,9 @@
+{
+	"bars": [ { "id": 1, "name": "Menu Bar #1", "items": [ { "link": 32001 }, { "link": 32002 } ] } ],
+	"menus": [
+		{ "link": 32001, "title": "File", "items": [
+			{ "title": "Quit", "shortcutAccel": true, "shortcutKey": "Q", "action": "quit" } ] },
+		{ "link": 32002, "title": "Demonstration", "items": [
+			{ "title": "Reset demonstration data", "method": "Demo_Reset" } ] }
+	]
+}
